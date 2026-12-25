@@ -52,6 +52,8 @@ flowchart LR
 
 The CLI and the web app both call the `Moderator` class in `service.py`, so they share one core.
 
+![Rules tab: the paragraphs found for an advertising comment and the full forum rules](https://raw.githubusercontent.com/dawidolko/CommentModerator-LLM-Python/main/docs/screenshots/05_rules.png)
+
 ## Configuration
 
 [`config.yaml`](https://github.com/dawidolko/CommentModerator-LLM-Python/blob/main/config.yaml) sets the models, generation options (for example `temperature: 0.1`, `seed: 42`, `num_ctx: 4096` for verdicts), chat options, retrieval (`method: dense`, `rrf_k: 60`), the baseline threshold and the data paths. Environment variables override the model names and the Ollama address. Each Ollama parameter is explained in [`docs/parameters.md`](https://github.com/dawidolko/CommentModerator-LLM-Python/blob/main/docs/parameters.md).

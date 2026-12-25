@@ -1,5 +1,7 @@
 # Comment Moderator LLM
 
+![Comment Moderator LLM: a picture of the project above a band with its logo, its name and dawidolko.pl](https://raw.githubusercontent.com/wiki/dawidolko/CommentModerator-LLM-Python/images/banner.jpg)
+
 A Python application that helps a forum moderator, built on a local LLM served by Ollama. Every comment gets categories (insult, obscene, threat, identity hate, spam), a severity from 0 to 3, a decision (allow, review or remove) and a one-sentence reason. In the RAG mode the verdict also cites the paragraph of the forum rules it is based on.
 
 It is the final project of the *Introduction to Large Language Models* course at the University of Rzeszów. The README maps each feature to the course grading thresholds, and the course report (in Polish) is in [`docs/`](https://github.com/dawidolko/CommentModerator-LLM-Python/tree/main/docs). Everything runs locally with no paid API.
@@ -17,6 +19,12 @@ There is no hosted demo; the app runs on your machine (web UI on port 7860). Scr
 - Baseline comparison against `unitary/toxic-bert`
 - Evaluation on a labelled synthetic set, with results in [`examples/evaluation/`](https://github.com/dawidolko/CommentModerator-LLM-Python/tree/main/examples/evaluation)
 - A `moderator` CLI (Typer and Rich) and a Gradio web app with six tabs, a Polish and English interface and a light and dark theme
+
+![Single comment tab: a threat in Polish removed in the RAG mode, with the severity meter, the threat category and the cited paragraph §3.1 of the forum rules](https://raw.githubusercontent.com/dawidolko/CommentModerator-LLM-Python/main/docs/screenshots/01_single_comment.png)
+
+![Batch tab: statistics tiles, the chart of categories and decisions, and the table of 40 moderated comments](https://raw.githubusercontent.com/dawidolko/CommentModerator-LLM-Python/main/docs/screenshots/03_batch.png)
+
+![Chat tab: the model lists the threats in comments.txt with their ids and reasons](https://raw.githubusercontent.com/dawidolko/CommentModerator-LLM-Python/main/docs/screenshots/04_chat.png)
 
 ## Tech stack
 
